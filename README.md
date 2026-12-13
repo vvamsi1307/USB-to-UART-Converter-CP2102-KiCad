@@ -2,7 +2,7 @@
 
 A compact **USB-C to UART converter** for programming and debugging microcontrollers. The board is protected against ESD and over-current and fits on a small 2-layer PCB.
 
-![KiCad](https://img.shields.io/badge/KiCad-9.0-314CB0?style=for-the-badge&logo=kicad&logoColor=white) ![CP2102N](https://img.shields.io/badge/CP2102N-e8590c?style=for-the-badge) ![USB](https://img.shields.io/badge/USB-Type----C-555?style=for-the-badge) ![PCB](https://img.shields.io/badge/PCB-2_layer-2ea043?style=for-the-badge)
+![KiCad](https://img.shields.io/badge/KiCad-9.0-314CB0?style=for-the-badge&logo=kicad&logoColor=white) ![CP2102N](https://img.shields.io/badge/CP2102N-e8590c?style=for-the-badge) ![USB](https://img.shields.io/badge/USB-Type--C-555?style=for-the-badge) ![PCB](https://img.shields.io/badge/PCB-2_layer-2ea043?style=for-the-badge)
 
 <p align="center"><img src="usb%20to%20uart/picture/Screenshot%202026-03-06%20143138.png" width="80%" alt="3D render of the USB-C to UART board"></p>
 
